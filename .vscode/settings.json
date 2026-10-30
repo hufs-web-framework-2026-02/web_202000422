@@ -1,0 +1,6 @@
+{
+  "eslint.workingDirectories": [
+    { "directory": "./myapp" }
+  ],
+  "eslint.validate": ["javascript", "javascriptreact"]
+}
