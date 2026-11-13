@@ -10,7 +10,7 @@ public class H2ConsoleConfig {
 
     @Bean
     public ServletRegistrationBean<JakartaWebServlet> h2servletRegistration() {
-        ServletRegistrationBean<JakartaWebServlet> registrationBean = 
+        ServletRegistrationBean<JakartaWebServlet> registrationBean =
             new ServletRegistrationBean<>(new JakartaWebServlet(), "/h2-console/*");
         registrationBean.setName("H2ConsoleServlet");
         return registrationBean;
