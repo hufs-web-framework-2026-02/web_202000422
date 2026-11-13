@@ -59,9 +59,55 @@
   color: #5b6475;
 }
 
+.weather-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.weather-summary img {
+  flex: none;
+}
+
+.weather-temperature {
+  color: #172033 !important;
+  font-size: 1.8rem;
+  font-weight: 750;
+}
+
+.weather-error {
+  overflow-wrap: anywhere;
+  color: #b42318 !important;
+}
+
 .component-card form {
   display: grid;
   gap: 14px;
+}
+
+.github-search-form {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+}
+
+.github-search-form .form-field {
+  min-width: 0;
+}
+
+.repository-list {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding-left: 20px;
+  overflow-wrap: anywhere;
+}
+
+.repository-list a {
+  color: #1d4ed8;
+}
+
+.repository-list a:hover {
+  text-decoration-thickness: 2px;
 }
 
 .form-field {

@@ -16,6 +16,7 @@ function MyForm() {
 
   function handleSubmit(event) {
     event.preventDefault()
+    alert('학번: 202000422')
     setGreeting(`${user.firstName} ${user.lastName}님, 환영합니다!`)
   }
 
