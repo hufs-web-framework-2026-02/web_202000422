@@ -1,6 +1,6 @@
 const cars = [
   { id: 1, brand: 'Ford', model: 'Mustang' },
-  { id: 2, brand: 'Volkswagen', model: 'Beetle' },
+  { id: 2, brand: 'VW', model: 'Beetle' },
   { id: 3, brand: 'Tesla', model: 'Model S' },
 ]
 

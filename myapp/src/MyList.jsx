@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const numbers = [...Array.from({ length: 1000 }, (_, index) => index), 12345678]
+const numbers = [...Array.from({ length: 100 }, (_, index) => index + 1), 202000422]
 const pageSize = 20
 
 function MyList() {

@@ -1,1 +1,13 @@
 테스트 파일입니다.
+
+let count = 10;
+
+if (count > 5) {
+
+	const total = count * 2;
+
+	console.log(total); // 20
+
+}
+
+console.log(total); // 오류, 스코프 밖
