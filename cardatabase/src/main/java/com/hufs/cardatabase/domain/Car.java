@@ -5,6 +5,7 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.ManyToOne;
 
 @Entity
 public class Car {
@@ -21,6 +22,9 @@ public class Car {
     private int year;
 
     private int price;
+
+    @ManyToOne
+    private Owner owner;
 
     public Car() {
     }
@@ -80,6 +84,14 @@ public class Car {
 
     public int getPrice() {
         return price;
+    }
+
+    public Owner getOwner() {
+        return owner;
+    }
+
+    public void setOwner(Owner owner) {
+        this.owner = owner;
     }
 
     public void setPrice(int price) {
